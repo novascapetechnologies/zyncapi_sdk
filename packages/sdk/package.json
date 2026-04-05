@@ -1,0 +1,42 @@
+{
+  "name": "@zyncapi/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript/JavaScript SDK for ZyncAPI — one SDK for KRA, M-PESA, Flutterwave, eTIMS, SHA, and Glovo APIs",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "dependencies": {
+    "@zyncapi/types": "*"
+  },
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3"
+  },
+  "license": "MIT",
+  "keywords": [
+    "zyncapi",
+    "kra",
+    "mpesa",
+    "flutterwave",
+    "etims",
+    "sha",
+    "glovo",
+    "kenya",
+    "api",
+    "sdk"
+  ]
+}
